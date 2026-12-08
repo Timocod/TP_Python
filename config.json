@@ -1,0 +1,8 @@
+{
+    "destination": "backups",
+    "sources": [
+        "notes.txt",
+        "documents",
+        "inexistant.txt"
+    ]
+}
