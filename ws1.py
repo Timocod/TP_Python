@@ -1,4 +1,5 @@
 import random
+
 MIN, MAX = 1, 100
 secret = random.randint(MIN, MAX)
 essais = 0

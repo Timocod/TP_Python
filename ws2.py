@@ -14,12 +14,11 @@ def recherche_dichotomique(tableau,valeur):
     return -1
 tableau = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]
 tableau_trie = sorted(tableau)
-print(f"Tableau trié :", tableau_trie)
+print("Tableau trié :", tableau_trie)
 try:
     valeur = int(input("Entrez la valeur à rechercher : "))
 except ValueError:
     print("Il faut entrer un nombre entier.")
-    exit()
 else:
     position = recherche_dichotomique(tableau_trie, valeur)
 

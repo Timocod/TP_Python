@@ -3,6 +3,7 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 
+
 def charger_config(chemin):
     try:
         with open(chemin, encoding="utf-8") as fichier:

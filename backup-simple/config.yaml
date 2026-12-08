@@ -1,0 +1,10 @@
+sources:
+  - ./docs
+  - ./notes.txt
+destination: ./backup
+database: backup.db
+log_file: backup.log
+exclude:
+  - .git
+  - __pycache__
+  - "*.tmp"
