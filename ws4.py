@@ -8,8 +8,8 @@ Aux maux du cœur et aux mille chocs naturels
 Qui sont l’héritage de la chair : c’est un dénouement
 Qu’on doit souhaiter avec ferveur."""
 
-laregeur_max = 40
-barre = " ■ " * laregeur_max
+largeur_max = 40
+barre = "■" * largeur_max
 
 frequences = {}
 for caractere in texte.lower():
@@ -26,5 +26,5 @@ else:
 maximum = max(frequences.values())
 
 for lettre in lettres:
-    longueur = max(1, round(frequences[lettre] / maximum * laregeur_max))
+    longueur = max(1, round(frequences[lettre] / maximum * largeur_max))
     print(f"{lettre} {barre[:longueur]} {frequences[lettre]}")
